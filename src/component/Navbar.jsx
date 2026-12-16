@@ -3,7 +3,7 @@ import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
 function Navbar() {
     return (
         <>
-            <div className='w-[80%] pt-4 flex items-center justify-between '>
+            <div className='w-[70%] pt-4 flex items-center justify-between fixed'>
                 <Link to="/" className=' flex items-center gap-3'>
                     <h1 className='p-1.5 px-2 text-[#032211] bg-[#00e676] text-[25px]  rounded-lg font-bold'>GOA</h1>
                     <h2 className='text-white text-[25px] font-bold'>Goa-Oriented Academy</h2>

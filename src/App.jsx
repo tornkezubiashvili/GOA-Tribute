@@ -5,6 +5,7 @@ import About from "./component/About";
 import Mma from "./component/Mma";
 import Register from "./component/Register";
 import Homepaje from "../Homepaje";
+import Footer from "../Footer";
 
 
 
@@ -21,6 +22,7 @@ function App() {
                     <Route path="/Register" element={<Register />} />
 
                 </Routes>
+                <Footer />
             </BrowserRouter>
 
 
