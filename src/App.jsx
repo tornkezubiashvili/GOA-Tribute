@@ -4,6 +4,7 @@ import { useState, createContext, useContext, useEffect } from "react";
 import About from "./component/About";
 import Mma from "./component/Mma";
 import Register from "./component/Register";
+import Homepaje from "../Homepaje";
 
 
 
@@ -14,7 +15,7 @@ function App() {
             <BrowserRouter>
                 <Header />
                 <Routes>
-                    <Route path="/" element={""} />
+                    <Route path="/" element={<Homepaje />} />
                     <Route path="/about" element={<About />} />
                     <Route path="/MMA" element={<Mma />} />
                     <Route path="/Register" element={<Register />} />
