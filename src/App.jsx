@@ -8,22 +8,27 @@ import Homepaje from "../Homepaje";
 import Footer from "../Footer";
 
 
-
+export const UserContext = createContext();
 function App() {
+
+    const localUser = localStorage.getItem("user");
+    const [user, setUser] = useState(localUser ? JSON.parse(localUser) : []);
 
     return (
         <>
-            <BrowserRouter>
-                <Header />
-                <Routes>
-                    <Route path="/" element={<Homepaje />} />
-                    <Route path="/about" element={<About />} />
-                    <Route path="/MMA" element={<Mma />} />
-                    <Route path="/Register" element={<Register />} />
+            <UserContext.Provider value={{ user, setUser }}>
+                <BrowserRouter>
+                    <Header />
+                    <Routes>
+                        <Route path="/" element={<Homepaje />} />
+                        <Route path="/about" element={<About />} />
+                        <Route path="/MMA" element={<Mma />} />
+                        <Route path="/Register" element={<Register />} />
 
-                </Routes>
-                <Footer />
-            </BrowserRouter>
+                    </Routes>
+                    <Footer />
+                </BrowserRouter>
+            </UserContext.Provider>
 
 
         </>
