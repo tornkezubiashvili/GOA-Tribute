@@ -23,15 +23,15 @@ function Mainpage() {
                             <Link to="/MMA" className='bg-[#11151c] border border-[#00c864] text-white font-bold px-5 py-2.5 rounded-lg transition-all duration-300 hover:bg-[#00c864] hover:-translate-y-0.5 hover:shadow-[0_6px_20px_rgba(0,230,118,0.35)]'>GOA Martial Arts (MMA)</Link>
                         </div>
                     </div>
-                    <div className='w-110 h-83 bg-[#0b0e14] top-15 p-7 rounded-[10px] relative  hover:border border-[#00c864] hover:top-13  hover:shadow-[0_6px_20px_rgba(0,230,118,0.35)] '>
+                    <div className='w-110 h-95 bg-[#0b0e14] top-15 p-7 rounded-[10px] relative  hover:border border-[#00c864] hover:top-13  hover:shadow-[0_6px_20px_rgba(0,230,118,0.35)] '>
                         <p className='text-[20px] text-[#525f73]'>// GOA-ს მთავარი პრინციპი</p>
-                        <div>
+                        <div className='flex flex-col gap-13'>
                             <div>
                                 <p className='text-white text-[20px]'><span className='text-[#a673da]'>const</span> goaStudent = {'{'}</p>
                                 <div className='relative left-6'>
-                                    <p className='text-white text-[20px]'>coding: <span className='text-[#02b660]'>"Full-Stack & Python"</span>,</p>
-                                    <p className='text-white text-[20px]'>sport: <span className='text-[#be1d28]'>"MMA & Grappling"</span>,</p>
-                                    <p className='text-white text-[20px]'>mindset: <span className='text-[#34aee6]'>"Goal-Oriented"</span>,</p>
+                                    <p className='text-white text-[20px] flex gap-3'>coding: <span className='text-[#02b660]'>"Full-Stack & Python"</span>,</p>
+                                    <p className='text-white text-[20px] flex gap-3'>sport: <span className='text-[#be1d28]'>"MMA & Grappling"</span>,</p>
+                                    <p className='text-white text-[20px] flex gap-3'>mindset: <span className='text-[#34aee6]'>"Goal-Oriented"</span>,</p>
                                 </div>
                                 <p className='text-white text-[20px]'>{'}'};</p>
                             </div>
