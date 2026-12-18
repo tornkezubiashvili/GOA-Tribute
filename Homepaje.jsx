@@ -6,8 +6,6 @@ function Homepaje() {
     return (
         <>
             <Mainpage />
-
-
         </>
     )
 }
